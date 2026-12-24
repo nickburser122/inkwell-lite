@@ -27,6 +27,4 @@ Autosaves to `localStorage` under `inkwell.studio.v1`, the same key as before, s
 ## Not included
 Paper templates, photo capture, tracing, kerning, alternates, TTF/WOFF export and `.fontproject` files from the original repo.
 
-Not published yet, so there is no public URL.
-
 Fonts: Archivo and Caveat (OFL). Libraries: opentype.js 1.3.4 (MIT), clipper-lib 6.4.2 (BSL). Their licence headers are kept.
