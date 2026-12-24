@@ -1,7 +1,8 @@
-<!doctype html><meta charset="utf-8"><title>Inkwell self-test</title>
+<!doctype html><meta charset="utf-8"><title>Inkwell self-test</title><link rel="icon" type="image/x-icon" href="favicon.ico"><link rel="icon" type="image/svg+xml" href="images/logo.svg">
 <style>body{margin:0}iframe{width:100vw;height:100vh;border:0;display:block}</style>
-<iframe id="f" src="index.html"></iframe>
+<iframe id="f"></iframe>
 <script>
+localStorage.removeItem('inkwell.studio.v1');
 f.onload=async()=>{
   const w=f.contentWindow,d=w.document,$=i=>d.getElementById(i),pad=$('pad'),ok=(n,v)=>console.log((v?'PASS ':'FAIL ')+n);
   const wait=t=>new Promise(r=>setTimeout(r,t));await wait(400);
@@ -29,4 +30,5 @@ f.onload=async()=>{
   await wait(400);ok('autosaved',JSON.parse(w.localStorage.getItem('inkwell.studio.v1')).doc.glyphs.T.s.length===2);
   document.body.dataset.done=1;console.log('DONE');
 };
+f.src='index.html';
 </script>
