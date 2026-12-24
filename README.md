@@ -1,4 +1,4 @@
-# Inkwell
+# Inkwell lite
 
 A one-screen font editor: draw letters, see them set in words, export an installable OTF. Based on the "Draw on screen" part of [simple-font-maker](https://github.com/nickburser122/simple-font-maker). No build step.
 
